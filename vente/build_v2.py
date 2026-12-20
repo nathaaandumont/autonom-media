@@ -4,7 +4,7 @@ C=f"https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@{SHA}/vente/"
 ORDER="https://www.autonomfr.fr/commande"
 BUNDLE = len(sys.argv)>1 and sys.argv[1]=="bundle"
 F="font-family:IDB,Inter,sans-serif"
-def cta(txt="Je récupère ce qui m'attend · 14,90 €", href=ORDER, big=True):
+def cta(txt="Je récupère ce qui m'attend · <span style=\"white-space:nowrap\">14,90 €</span>", href=ORDER, big=True):
     return f'<a class="cta" href="{href}" style="display:block;text-align:center;background:#E30613;color:#fff;text-decoration:none;font-weight:800;font-size:{19 if big else 17}px;padding:{18 if big else 16}px 20px;border-radius:14px">{txt}</a>'
 trust='<div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#A8A8A8;margin-top:10px"><span>🔒 Paiement sécurisé</span><span>⚡ Accès immédiat</span><span>📱 Lisible sur téléphone</span></div>'
 pay='<div style="text-align:center;font-size:12.5px;color:#8a8a8a;margin-top:8px">Carte bancaire · Apple Pay · Google Pay · Klarna (paiement via Stripe)</div>'
@@ -69,6 +69,7 @@ html=f'''<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><lin
 <style>
 @font-face{{font-family:'IDB';src:url({C}IDB.woff2) format('woff2');font-display:swap}}
 body{{margin:0;background:#0B0B0B}}
+#av section{{margin-left:0!important;margin-right:0!important;max-width:none!important;width:auto!important;border-radius:0!important}}
 #av{{text-align:left}} #av *{{box-sizing:border-box}}
 .cta:hover{{background:#b8000c !important}}
 .mq{{display:flex;width:max-content;animation:mq 28s linear infinite}}
