@@ -1,7 +1,21 @@
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preload" as="font" type="font/woff2" href="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/IDB.woff2" crossorigin><link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/mockup.webp">
+<style>
+@media (prefers-reduced-motion: no-preference){
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.hero-in{opacity:0;transform:translateY(18px);animation:heroIn .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes heroIn{to{opacity:1;transform:none}}
+.float{animation:flt 4s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+.cta{position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+}
+</style>
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 <style>
-@font-face{font-family:'IDB';src:url(https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/IDB.otf) format('opentype');}
+@font-face{font-family:'IDB';src:url(https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/IDB.woff2) format('woff2');font-display:swap;}
 body{margin:0;background:#0B0B0B}
 a{color:#E30613}a:hover{color:#b8000c}
 .cta:hover{background:#b8000c !important}
@@ -11,11 +25,11 @@ a{color:#E30613}a:hover{color:#b8000c}
 <!-- HERO -->
 <section style="background: #0B0B0B; color: #FFFFFF; padding: 26px 20px 34px">
 <div style="max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/logo-blanc.png" alt="AUTONOM" style="height: 16px; width: auto; align-self: flex-start">
+<img src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/logo-blanc.webp" alt="AUTONOM" style="height: 16px; width: auto; align-self: flex-start">
 <div style="font-weight: 800; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #FFD400; margin-top: 16px">🔒 Ce qu'on ne t'a jamais expliqué</div>
 <h1 style="font-family: IDB, Inter, sans-serif; font-weight: 900; font-size: clamp(48px, 13vw, 68px); line-height: 0.96; letter-spacing: -0.01em; margin: 0">L'argent qui <span style="color: #E30613">t'attend</span></h1>
 <p style="font-family: IDB, Inter, sans-serif; font-size: 23px; line-height: 1.15; margin: 0">Tu connais Ciclade ? Il reste 31 démarches que presque personne ne connaît.</p>
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/mockup.png" alt="Le guide L'argent qui t'attend en 3D, couverture rouge avec Thomas" style="width: 70%; max-width: 330px; align-self: center; margin-top: 4px">
+<img fetchpriority="high" width="640" src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/mockup.webp" alt="Le guide L'argent qui t'attend en 3D, couverture rouge avec Thomas" style="width: 70%; max-width: 330px; align-self: center; margin-top: 4px">
 <a class="cta" href="https://www.autonomfr.fr/commande" style="display: block; text-align: center; background: #E30613; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 19px; padding: 19px 20px; border-radius: 12px">Je découvre ce qui m'attend · 14,90 €</a>
 <div style="text-align: center; font-size: 14px; font-weight: 700; color: #FFD400">🔥 Prix de lancement, puis 24,90 € le 1er janvier</div>
 </div>
@@ -79,9 +93,9 @@ a{color:#E30613}a:hover{color:#b8000c}
 </div>
 <div style="font-family: IDB, Inter, sans-serif; font-size: 22px; line-height: 1.1; margin-bottom: 14px">Tout est expliqué. Clic par clic.</div>
 <div style="display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/fiche1.png" alt="Fiche 1 : un vieux compte ou un livret t'attend peut-être" style="width: 220px; flex: none; border-radius: 12px">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/ciclade.png" alt="Capture annotée du site Ciclade" style="width: 220px; flex: none; border-radius: 12px">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/vol.png" alt="Fiche vol retardé : jusqu'à 600 euros" style="width: 220px; flex: none; border-radius: 12px">
+<img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/fiche1.webp" alt="Fiche 1 : un vieux compte ou un livret t'attend peut-être" style="width: 220px; flex: none; border-radius: 12px">
+<img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/ciclade.webp" alt="Capture annotée du site Ciclade" style="width: 220px; flex: none; border-radius: 12px">
+<img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/vol.webp" alt="Fiche vol retardé : jusqu'à 600 euros" style="width: 220px; flex: none; border-radius: 12px">
 </div>
 <div style="font-size: 15px; color: #D6D6D6; margin-top: 12px">Étapes numérotées · liens officiels · 4 lettres types · captures des vrais sites</div>
 </div>
@@ -90,7 +104,7 @@ a{color:#E30613}a:hover{color:#b8000c}
 <section style="padding: 40px 20px 10px">
 <div style="max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 6px">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/thomas.png" alt="Thomas, le personnage d'AUTONOM" style="width: 56px; flex: none; border-radius: 50%; background: #E30613; aspect-ratio: 1 / 1; object-fit: cover; object-position: top">
+<img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/thomas.webp" alt="Thomas, le personnage d'AUTONOM" style="width: 56px; flex: none; border-radius: 50%; background: #E30613; aspect-ratio: 1 / 1; object-fit: cover; object-position: top">
 <h2 style="font-family: IDB, Inter, sans-serif; font-size: 30px; line-height: 1.05; margin: 0">Tu hésites ? Normal.</h2>
 </div>
 <div style="border-bottom: 1px solid #E3E3E3; padding: 10px 0"><div style="font-weight: 800; font-size: 17px">« C'est gratuit sur internet. »</div><div style="font-size: 15px; color: #444; margin-top: 2px">Public, oui. Mais noyé dans des dizaines de sites. On te montre où cliquer.</div></div>
@@ -111,7 +125,7 @@ a{color:#E30613}a:hover{color:#b8000c}
 <section style="padding: 30px 20px 40px">
 <div style="max-width: 520px; margin: 0 auto; background: #F3F3F3; border-radius: 18px; padding: 24px 20px">
 <div style="display: flex; gap: 14px; align-items: center">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/thomas.png" alt="Thomas, le personnage d'AUTONOM" style="width: 72px; flex: none; border-radius: 50%; background: #E30613; aspect-ratio: 1 / 1; object-fit: cover; object-position: top">
+<img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/thomas.webp" alt="Thomas, le personnage d'AUTONOM" style="width: 72px; flex: none; border-radius: 50%; background: #E30613; aspect-ratio: 1 / 1; object-fit: cover; object-position: top">
 <h2 style="font-family: IDB, Inter, sans-serif; font-size: 28px; line-height: 1.05; margin: 0">Le seul vrai risque ? <span style="color: #E30613">Ne pas vérifier.</span></h2>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px; font-size: 16px; line-height: 1.4">
@@ -172,20 +186,27 @@ a{color:#E30613}a:hover{color:#b8000c}
 <!-- FOOTER -->
 <footer style="background: #0B0B0B; color: #A8A8A8; padding: 30px 20px 38px">
 <div style="max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; font-size: 13px">
-<img src="https://raw.githubusercontent.com/nathaaandumont/autonom-media/main/vente/logo-blanc.png" alt="AUTONOM" style="height: 15px; width: auto; align-self: flex-start">
+<img src="https://cdn.jsdelivr.net/gh/nathaaandumont/autonom-media@main/vente/logo-blanc.webp" alt="AUTONOM" style="height: 15px; width: auto; align-self: flex-start">
 <div style="display: flex; gap: 10px; flex-wrap: wrap">
 <a class="soc" href="https://www.instagram.com/autonomfr" style="display: flex; align-items: center; gap: 8px; background: #1a1a1a; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 16px; border-radius: 10px; min-height: 44px; box-sizing: border-box">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#FFFFFF"></circle></svg>@autonomfr</a>
 <a class="soc" href="https://www.youtube.com/channel/UC4e0lPzSFNxAi6aatak_I8Q" style="display: flex; align-items: center; gap: 8px; background: #1a1a1a; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 16px; border-radius: 10px; min-height: 44px; box-sizing: border-box">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9l5 3-5 3z" fill="#FFFFFF"></path></svg>YouTube AUTONOM</a>
 </div>
-<div style="display: flex; gap: 16px; flex-wrap: wrap"><a href="#mentions" style="color: #D6D6D6">Mentions légales</a><a href="#mentions" style="color: #D6D6D6">Confidentialité</a><span style="color:#8a8a8a">CGV : affichées et acceptées au paiement</span></div>
+<div style="display: flex; gap: 16px; flex-wrap: wrap"><a href="https://www.autonomfr.fr/mentions-legales" style="color: #D6D6D6">Mentions légales et confidentialité</a><span style="color:#8a8a8a">CGV : affichées et acceptées au paiement</span></div>
 </div>
 </footer>
 </div>
-<section id="mentions" style="background:#0B0B0B;color:#9a9a9a;padding:10px 20px 40px;font-family:Inter,system-ui,sans-serif;font-size:12px;line-height:1.55">
-<div style="max-width:520px;margin:0 auto">
-<p><b style="color:#d6d6d6">Mentions légales.</b> Éditeur : DUMONT-SERVANT CONSULTING (BARENO MUSIC PRODUCTION), SAS au capital de 500 €, siège 53 rue Pouchet, 75017 Paris, SIREN 101 433 787, RCS Paris, TVA FR54101433787. Marque AUTONOM. Directeur de la publication : Nathan Dumont-Servant. Contact : contact@autonomfr.fr. Hébergement : systeme.io (ITACWT Limited, 2 Cruise Park Rise, Tyrrelstown, Dublin 15, Irlande).</p>
-<p><b style="color:#d6d6d6">Données personnelles.</b> Les données saisies à la commande (nom, e-mail, paiement) servent uniquement à te livrer le guide, à t'envoyer ses mises à jour et à tenir notre comptabilité. Le paiement est traité par Stripe ; nous n'avons jamais accès à ta carte. Tu peux demander l'accès, la correction ou la suppression de tes données à contact@autonomfr.fr, et saisir la CNIL (cnil.fr).</p>
-<p>Ce guide donne une information générale : ce n'est ni un conseil juridique ni un conseil financier personnalisé. Aucun montant n'est garanti.</p>
-</div></section><script>(function(){var end=new Date('2026-12-31T23:59:59+01:00').getTime();function u(){var ms=Math.max(0,end-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);var f=ms===0?'0 min':(d>0?d+' j '+h+' h '+m+' min':h+' h '+m+' min');document.querySelectorAll('.cd-full').forEach(function(e){e.textContent=f});document.querySelectorAll('.cd-d').forEach(function(e){e.textContent=d});document.querySelectorAll('.cd-h').forEach(function(e){e.textContent=String(h).padStart(2,'0')});document.querySelectorAll('.cd-m').forEach(function(e){e.textContent=String(m).padStart(2,'0')});}u();setInterval(u,30000);})();</script>
+<script>(function(){var end=new Date('2026-12-31T23:59:59+01:00').getTime();function u(){var ms=Math.max(0,end-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);var f=ms===0?'0 min':(d>0?d+' j '+h+' h '+m+' min':h+' h '+m+' min');document.querySelectorAll('.cd-full').forEach(function(e){e.textContent=f});document.querySelectorAll('.cd-d').forEach(function(e){e.textContent=d});document.querySelectorAll('.cd-h').forEach(function(e){e.textContent=String(h).padStart(2,'0')});document.querySelectorAll('.cd-m').forEach(function(e){e.textContent=String(m).padStart(2,'0')});}u();setInterval(u,30000);})();</script><script>(function(){
+var red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(red||!('IntersectionObserver' in window))return;
+var hero=document.querySelector('section');
+if(hero){[].forEach.call(hero.querySelectorAll(':scope > div > *'),function(e,i){e.classList.add('hero-in');e.style.animationDelay=(i*0.12)+'s';});
+var m=hero.querySelector('img[fetchpriority]');if(m){m.addEventListener('animationend',function(){m.classList.add('float')},{once:true});}}
+var items=[];[].forEach.call(document.querySelectorAll('section'),function(s,si){if(si===0)return;[].forEach.call(s.querySelectorAll(':scope > div > *, :scope > div > div > div'),function(e){if(e.closest('.rv'))return;items.push(e);});});
+items.forEach(function(e){e.classList.add('rv');});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;var p=e.parentElement,idx=[].indexOf.call(p.children,e);e.style.transitionDelay=Math.min(idx*0.07,0.35)+'s';e.classList.add('in');io.unobserve(e);count(e);}});},{rootMargin:'0px 0px -8% 0px'});
+items.forEach(function(e){io.observe(e);});
+function count(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);var n;var list=[];while(n=w.nextNode()){if(/^\s*\+?\d[\d\u202f\u00a0 ]*(,\d+)?\s*(€|%)\s*$/.test(n.textContent))list.push(n);}
+list.forEach(function(n){var raw=n.textContent;var num=parseFloat(raw.replace(/[^\d,]/g,'').replace(',','.'));if(!(num>=10))return;var dec=(raw.indexOf(',')>-1)?2:0;var t0=null;function f(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/900);k=1-Math.pow(1-k,3);var v=(num*k).toFixed(dec).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');n.textContent=raw.replace(/\d[\d\u202f\u00a0 ]*(,\d+)?/,v);if(k<1)requestAnimationFrame(f);else n.textContent=raw;}requestAnimationFrame(f);});}
+})();</script>
